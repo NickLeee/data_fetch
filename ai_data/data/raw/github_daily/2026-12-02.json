@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-02T12:33:16+00:00",
+  "universe": 914,
+  "snapshot": 854,
+  "trending": 22,
+  "new_candidates": 147,
+  "growth_top": [
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "gain": 4939,
+      "window_days": 7,
+      "stars_per_day": 705.6,
+      "age_days": 313,
+      "signal": "trending"
+    },
+    {
+      "repo": "nexu-io/opengame",
+      "gain": 4787,
+      "window_days": 7,
+      "stars_per_day": 683.9,
+      "age_days": 7,
+      "signal": "new"
+    },
+    {
+      "repo": "alesha-pro/llm.asm",
+      "gain": 4704,
+      "window_days": 7,
+      "stars_per_day": 672.0,
+      "age_days": 7,
+      "signal": "new"
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "gain": 2804,
+      "window_days": 7,
+      "stars_per_day": 400.6,
+      "age_days": 90,
+      "signal": "trending"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "gain": 2622,
+      "window_days": 7,
+      "stars_per_day": 374.6,
+      "age_days": 320,
+      "signal": "trending"
+    },
+    {
+      "repo": "n8n-io/nod",
+      "gain": 2504,
+      "window_days": 7,
+      "stars_per_day": 357.7,
+      "age_days": 68,
+      "signal": "trending"
+    },
+    {
+      "repo": "sol1560/Captae",
+      "gain": 1738,
+      "window_days": 6,
+      "stars_per_day": 289.7,
+      "age_days": 6,
+      "signal": "new"
+    },
+    {
+      "repo": "obsidianmd/obsidian-skills",
+      "gain": 1935,
+      "window_days": 7,
+      "stars_per_day": 276.4,
+      "age_days": 334,
+      "signal": "trending"
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "gain": 1761,
+      "window_days": 7,
+      "stars_per_day": 251.6,
+      "age_days": 198,
+      "signal": "trending"
+    },
+    {
+      "repo": "mays69426/oobabooga-webui",
+      "gain": 478,
+      "window_days": 2,
+      "stars_per_day": 239.0,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "finiteloop/truss",
+      "gain": 469,
+      "window_days": 2,
+      "stars_per_day": 234.5,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "meta/astryx",
+      "gain": 1529,
+      "window_days": 7,
+      "stars_per_day": 218.4,
+      "age_days": 327,
+      "signal": "trending"
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "gain": 1487,
+      "window_days": 7,
+      "stars_per_day": 212.4,
+      "age_days": 309,
+      "signal": "trending"
+    },
+    {
+      "repo": "backnotprop/plannotator",
+      "gain": 1222,
+      "window_days": 7,
+      "stars_per_day": 174.6,
+      "age_days": 339,
+      "signal": "trending"
+    },
+    {
+      "repo": "mocasus/unprompted",
+      "gain": 516,
+      "window_days": 3,
+      "stars_per_day": 172.0,
+      "age_days": 3,
+      "signal": "new"
+    }
+  ]
+}
