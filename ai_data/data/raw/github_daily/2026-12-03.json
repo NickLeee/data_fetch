@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-03T16:41:58+00:00",
+  "universe": 936,
+  "snapshot": 871,
+  "trending": 23,
+  "new_candidates": 147,
+  "growth_top": [
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "gain": 4684,
+      "window_days": 7,
+      "stars_per_day": 669.1,
+      "age_days": 314,
+      "signal": "trending"
+    },
+    {
+      "repo": "n8n-io/nod",
+      "gain": 2709,
+      "window_days": 7,
+      "stars_per_day": 387.0,
+      "age_days": 69,
+      "signal": "trending"
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "gain": 2675,
+      "window_days": 7,
+      "stars_per_day": 382.1,
+      "age_days": 91,
+      "signal": "trending"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "gain": 2668,
+      "window_days": 7,
+      "stars_per_day": 381.1,
+      "age_days": 321,
+      "signal": "trending"
+    },
+    {
+      "repo": "obsidianmd/obsidian-skills",
+      "gain": 2082,
+      "window_days": 7,
+      "stars_per_day": 297.4,
+      "age_days": 335,
+      "signal": "trending"
+    },
+    {
+      "repo": "sol1560/Captae",
+      "gain": 1822,
+      "window_days": 7,
+      "stars_per_day": 260.3,
+      "age_days": 7,
+      "signal": "new"
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "gain": 1678,
+      "window_days": 7,
+      "stars_per_day": 239.7,
+      "age_days": 199,
+      "signal": "trending"
+    },
+    {
+      "repo": "finiteloop/truss",
+      "gain": 709,
+      "window_days": 3,
+      "stars_per_day": 236.3,
+      "age_days": 3,
+      "signal": "new"
+    },
+    {
+      "repo": "meta/astryx",
+      "gain": 1429,
+      "window_days": 7,
+      "stars_per_day": 204.1,
+      "age_days": 328,
+      "signal": "trending"
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "gain": 1420,
+      "window_days": 7,
+      "stars_per_day": 202.9,
+      "age_days": 310,
+      "signal": "trending"
+    },
+    {
+      "repo": "backnotprop/plannotator",
+      "gain": 1177,
+      "window_days": 7,
+      "stars_per_day": 168.1,
+      "age_days": 340,
+      "signal": "trending"
+    },
+    {
+      "repo": "NebuSec/ArtexPot",
+      "gain": 499,
+      "window_days": 3,
+      "stars_per_day": 166.3,
+      "age_days": 3,
+      "signal": "new"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "gain": 1076,
+      "window_days": 7,
+      "stars_per_day": 153.7,
+      "age_days": 410,
+      "signal": "trending"
+    },
+    {
+      "repo": "mocasus/unprompted",
+      "gain": 560,
+      "window_days": 4,
+      "stars_per_day": 140.0,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "gain": 922,
+      "window_days": 7,
+      "stars_per_day": 131.7,
+      "age_days": 448,
+      "signal": "trending"
+    }
+  ]
+}
