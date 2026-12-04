@@ -7528,3 +7528,13 @@
 {"date": "2026-12-03", "symbol": "ES=F", "close": 7412.75, "volume": 817870}
 {"date": "2026-12-01", "symbol": "DGS10", "close": 5.06, "volume": null}
 {"date": "2026-12-01", "symbol": "DGS2", "close": 4.84, "volume": null}
+{"date": "2026-12-04", "symbol": "NVDA", "close": 138.81, "volume": 334956173}
+{"date": "2026-12-04", "symbol": "MSFT", "close": 450.0, "volume": 27915997}
+{"date": "2026-12-04", "symbol": "GOOG", "close": 281.75, "volume": 19584725}
+{"date": "2026-12-04", "symbol": "META", "close": 625.7, "volume": 13553437}
+{"date": "2026-12-04", "symbol": "BABA", "close": 85.38, "volume": 7414415}
+{"date": "2026-12-04", "symbol": "BIDU", "close": 62.47, "volume": 2453164}
+{"date": "2026-12-04", "symbol": "NQ=F", "close": 26917.75, "volume": 884652}
+{"date": "2026-12-04", "symbol": "ES=F", "close": 7298.75, "volume": 1841705}
+{"date": "2026-12-03", "symbol": "DGS10", "close": 5.08, "volume": null}
+{"date": "2026-12-03", "symbol": "DGS2", "close": 4.86, "volume": null}
