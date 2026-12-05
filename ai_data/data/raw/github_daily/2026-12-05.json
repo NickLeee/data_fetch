@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-05T21:57:21+00:00",
+  "universe": 962,
+  "snapshot": 892,
+  "trending": 19,
+  "new_candidates": 143,
+  "growth_top": [
+    {
+      "repo": "wrong-nebula/forma",
+      "gain": 9578,
+      "window_days": 3,
+      "stars_per_day": 3192.7,
+      "age_days": 3,
+      "signal": "new"
+    },
+    {
+      "repo": "stablyai/orca",
+      "gain": 14211,
+      "window_days": 7,
+      "stars_per_day": 2030.1,
+      "age_days": 263,
+      "signal": "trending"
+    },
+    {
+      "repo": "obra/superpowers",
+      "gain": 6175,
+      "window_days": 7,
+      "stars_per_day": 882.1,
+      "age_days": 422,
+      "signal": "trending"
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "gain": 4880,
+      "window_days": 7,
+      "stars_per_day": 697.1,
+      "age_days": 233,
+      "signal": "trending"
+    },
+    {
+      "repo": "zhouxiaoka/autoclip",
+      "gain": 4676,
+      "window_days": 7,
+      "stars_per_day": 668.0,
+      "age_days": 515,
+      "signal": "trending"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "gain": 4550,
+      "window_days": 7,
+      "stars_per_day": 650.0,
+      "age_days": 316,
+      "signal": "trending"
+    },
+    {
+      "repo": "luka0x12/Lyra",
+      "gain": 1632,
+      "window_days": 3,
+      "stars_per_day": 544.0,
+      "age_days": 3,
+      "signal": "new"
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "gain": 3289,
+      "window_days": 7,
+      "stars_per_day": 469.9,
+      "age_days": 249,
+      "signal": "trending"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "gain": 2963,
+      "window_days": 7,
+      "stars_per_day": 423.3,
+      "age_days": 323,
+      "signal": "trending"
+    },
+    {
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "gain": 758,
+      "window_days": 2,
+      "stars_per_day": 379.0,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "p-e-w/heretic",
+      "gain": 2050,
+      "window_days": 7,
+      "stars_per_day": 292.9,
+      "age_days": 440,
+      "signal": "trending"
+    },
+    {
+      "repo": "seeARMS/keystone",
+      "gain": 1063,
+      "window_days": 4,
+      "stars_per_day": 265.8,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "NebuSec/ArtexPot",
+      "gain": 882,
+      "window_days": 5,
+      "stars_per_day": 176.4,
+      "age_days": 5,
+      "signal": "new"
+    },
+    {
+      "repo": "finiteloop/truss",
+      "gain": 839,
+      "window_days": 5,
+      "stars_per_day": 167.8,
+      "age_days": 5,
+      "signal": "new"
+    },
+    {
+      "repo": "mocasus/unprompted",
+      "gain": 677,
+      "window_days": 6,
+      "stars_per_day": 112.8,
+      "age_days": 6,
+      "signal": "new"
+    }
+  ]
+}
