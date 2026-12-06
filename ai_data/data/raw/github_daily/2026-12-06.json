@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-06T21:57:54+00:00",
+  "universe": 974,
+  "snapshot": 903,
+  "trending": 19,
+  "new_candidates": 146,
+  "growth_top": [
+    {
+      "repo": "wrong-nebula/forma",
+      "gain": 11111,
+      "window_days": 4,
+      "stars_per_day": 2777.8,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "stablyai/orca",
+      "gain": 14537,
+      "window_days": 7,
+      "stars_per_day": 2076.7,
+      "age_days": 264,
+      "signal": "trending"
+    },
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "gain": 8163,
+      "window_days": 7,
+      "stars_per_day": 1166.1,
+      "age_days": 215,
+      "signal": "trending"
+    },
+    {
+      "repo": "obra/superpowers",
+      "gain": 5922,
+      "window_days": 7,
+      "stars_per_day": 846.0,
+      "age_days": 423,
+      "signal": "trending"
+    },
+    {
+      "repo": "okimesem1983/blender-ai-mcp-addon",
+      "gain": 1577,
+      "window_days": 2,
+      "stars_per_day": 788.5,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "gain": 4816,
+      "window_days": 7,
+      "stars_per_day": 688.0,
+      "age_days": 234,
+      "signal": "trending"
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "gain": 4625,
+      "window_days": 7,
+      "stars_per_day": 660.7,
+      "age_days": 250,
+      "signal": "trending"
+    },
+    {
+      "repo": "zhouxiaoka/autoclip",
+      "gain": 4478,
+      "window_days": 7,
+      "stars_per_day": 639.7,
+      "age_days": 516,
+      "signal": "trending"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "gain": 4425,
+      "window_days": 7,
+      "stars_per_day": 632.1,
+      "age_days": 317,
+      "signal": "trending"
+    },
+    {
+      "repo": "luka0x12/Lyra",
+      "gain": 1710,
+      "window_days": 4,
+      "stars_per_day": 427.5,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "gain": 2930,
+      "window_days": 7,
+      "stars_per_day": 418.6,
+      "age_days": 324,
+      "signal": "trending"
+    },
+    {
+      "repo": "xikhar/pixelcore",
+      "gain": 776,
+      "window_days": 2,
+      "stars_per_day": 388.0,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "DimitriFourny/vibeOS",
+      "gain": 744,
+      "window_days": 2,
+      "stars_per_day": 372.0,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "p-e-w/heretic",
+      "gain": 2158,
+      "window_days": 7,
+      "stars_per_day": 308.3,
+      "age_days": 441,
+      "signal": "trending"
+    },
+    {
+      "repo": "ibelick/skills",
+      "gain": 1652,
+      "window_days": 6,
+      "stars_per_day": 275.3,
+      "age_days": 6,
+      "signal": "new"
+    }
+  ]
+}
