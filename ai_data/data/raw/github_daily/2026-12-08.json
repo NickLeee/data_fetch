@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-08T03:39:09+00:00",
+  "universe": 990,
+  "snapshot": 914,
+  "trending": 21,
+  "new_candidates": 146,
+  "growth_top": [
+    {
+      "repo": "stablyai/orca",
+      "gain": 15894,
+      "window_days": 7,
+      "stars_per_day": 2270.6,
+      "age_days": 266,
+      "signal": "trending"
+    },
+    {
+      "repo": "wrong-nebula/sculta",
+      "gain": 12922,
+      "window_days": 6,
+      "stars_per_day": 2153.7,
+      "age_days": 6,
+      "signal": "new"
+    },
+    {
+      "repo": "HKUDS/Game-Anything",
+      "gain": 2624,
+      "window_days": 2,
+      "stars_per_day": 1312.0,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "gain": 6959,
+      "window_days": 7,
+      "stars_per_day": 994.1,
+      "age_days": 217,
+      "signal": "trending"
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "gain": 6680,
+      "window_days": 7,
+      "stars_per_day": 954.3,
+      "age_days": 252,
+      "signal": "trending"
+    },
+    {
+      "repo": "obra/superpowers",
+      "gain": 5405,
+      "window_days": 7,
+      "stars_per_day": 772.1,
+      "age_days": 425,
+      "signal": "trending"
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "gain": 4403,
+      "window_days": 7,
+      "stars_per_day": 629.0,
+      "age_days": 236,
+      "signal": "trending"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "gain": 3959,
+      "window_days": 7,
+      "stars_per_day": 565.6,
+      "age_days": 319,
+      "signal": "trending"
+    },
+    {
+      "repo": "zhouxiaoka/autoclip",
+      "gain": 3834,
+      "window_days": 7,
+      "stars_per_day": 547.7,
+      "age_days": 518,
+      "signal": "trending"
+    },
+    {
+      "repo": "xikhar/pixelcore",
+      "gain": 1540,
+      "window_days": 4,
+      "stars_per_day": 385.0,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "gain": 2534,
+      "window_days": 7,
+      "stars_per_day": 362.0,
+      "age_days": 326,
+      "signal": "trending"
+    },
+    {
+      "repo": "p-e-w/heretic",
+      "gain": 2245,
+      "window_days": 7,
+      "stars_per_day": 320.7,
+      "age_days": 443,
+      "signal": "trending"
+    },
+    {
+      "repo": "luka0x12/Lyra",
+      "gain": 1828,
+      "window_days": 6,
+      "stars_per_day": 304.7,
+      "age_days": 6,
+      "signal": "new"
+    },
+    {
+      "repo": "datawhalechina/how-agentic",
+      "gain": 925,
+      "window_days": 4,
+      "stars_per_day": 231.2,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "DimitriFourny/vibeOS",
+      "gain": 869,
+      "window_days": 4,
+      "stars_per_day": 217.2,
+      "age_days": 4,
+      "signal": "new"
+    }
+  ]
+}
