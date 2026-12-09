@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-09T00:50:30+00:00",
+  "universe": 997,
+  "snapshot": 919,
+  "trending": 19,
+  "new_candidates": 147,
+  "growth_top": [
+    {
+      "repo": "stablyai/orca",
+      "gain": 17137,
+      "window_days": 7,
+      "stars_per_day": 2448.1,
+      "age_days": 267,
+      "signal": "trending"
+    },
+    {
+      "repo": "wrong-nebula/sculta",
+      "gain": 13983,
+      "window_days": 7,
+      "stars_per_day": 1997.6,
+      "age_days": 7,
+      "signal": "new"
+    },
+    {
+      "repo": "HKUDS/Game-Anything",
+      "gain": 3561,
+      "window_days": 3,
+      "stars_per_day": 1187.0,
+      "age_days": 3,
+      "signal": "new"
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "gain": 7273,
+      "window_days": 7,
+      "stars_per_day": 1039.0,
+      "age_days": 253,
+      "signal": "trending"
+    },
+    {
+      "repo": "sai2fast/zword",
+      "gain": 1278,
+      "window_days": 2,
+      "stars_per_day": 639.0,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "gain": 3943,
+      "window_days": 7,
+      "stars_per_day": 563.3,
+      "age_days": 237,
+      "signal": "trending"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "gain": 3692,
+      "window_days": 7,
+      "stars_per_day": 527.4,
+      "age_days": 320,
+      "signal": "trending"
+    },
+    {
+      "repo": "zhouxiaoka/autoclip",
+      "gain": 3360,
+      "window_days": 7,
+      "stars_per_day": 480.0,
+      "age_days": 519,
+      "signal": "trending"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "gain": 3172,
+      "window_days": 7,
+      "stars_per_day": 453.1,
+      "age_days": 180,
+      "signal": "trending"
+    },
+    {
+      "repo": "liebridunin1973/meshmuse",
+      "gain": 785,
+      "window_days": 2,
+      "stars_per_day": 392.5,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "xikhar/pixelcore",
+      "gain": 1949,
+      "window_days": 5,
+      "stars_per_day": 389.8,
+      "age_days": 5,
+      "signal": "new"
+    },
+    {
+      "repo": "Infisical/infisical",
+      "gain": 2408,
+      "window_days": 7,
+      "stars_per_day": 344.0,
+      "age_days": 1587,
+      "signal": "trending"
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "gain": 2300,
+      "window_days": 7,
+      "stars_per_day": 328.6,
+      "age_days": 142,
+      "signal": "trending"
+    },
+    {
+      "repo": "onuncapca1973/patchmind-free-api-for-blender",
+      "gain": 645,
+      "window_days": 2,
+      "stars_per_day": 322.5,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "p-e-w/heretic",
+      "gain": 1942,
+      "window_days": 7,
+      "stars_per_day": 277.4,
+      "age_days": 444,
+      "signal": "trending"
+    }
+  ]
+}
