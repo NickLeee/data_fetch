@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-11T07:11:31+00:00",
+  "universe": 1000,
+  "snapshot": 952,
+  "trending": 22,
+  "new_candidates": 146,
+  "growth_top": [
+    {
+      "repo": "stablyai/orca",
+      "gain": 18651,
+      "window_days": 7,
+      "stars_per_day": 2664.4,
+      "age_days": 269,
+      "signal": "trending"
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "gain": 9398,
+      "window_days": 7,
+      "stars_per_day": 1342.6,
+      "age_days": 78,
+      "signal": "trending"
+    },
+    {
+      "repo": "HKUDS/Game-Anything",
+      "gain": 5956,
+      "window_days": 5,
+      "stars_per_day": 1191.2,
+      "age_days": 5,
+      "signal": "new"
+    },
+    {
+      "repo": "Misakago/langcore-live2d-studio",
+      "gain": 2084,
+      "window_days": 2,
+      "stars_per_day": 1042.0,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "gain": 6790,
+      "window_days": 7,
+      "stars_per_day": 970.0,
+      "age_days": 255,
+      "signal": "trending"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "gain": 6347,
+      "window_days": 7,
+      "stars_per_day": 906.7,
+      "age_days": 182,
+      "signal": "trending"
+    },
+    {
+      "repo": "tt-a1i/archify",
+      "gain": 4584,
+      "window_days": 7,
+      "stars_per_day": 654.9,
+      "age_days": 240,
+      "signal": "trending"
+    },
+    {
+      "repo": "sai2fast/zword",
+      "gain": 2290,
+      "window_days": 4,
+      "stars_per_day": 572.5,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "Covex-Code/covex-neuron",
+      "gain": 2993,
+      "window_days": 6,
+      "stars_per_day": 498.8,
+      "age_days": 6,
+      "signal": "new"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "gain": 3337,
+      "window_days": 7,
+      "stars_per_day": 476.7,
+      "age_days": 553,
+      "signal": "trending"
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "gain": 2909,
+      "window_days": 7,
+      "stars_per_day": 415.6,
+      "age_days": 144,
+      "signal": "trending"
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "gain": 2859,
+      "window_days": 7,
+      "stars_per_day": 408.4,
+      "age_days": 66,
+      "signal": "trending"
+    },
+    {
+      "repo": "Infisical/infisical",
+      "gain": 2610,
+      "window_days": 7,
+      "stars_per_day": 372.9,
+      "age_days": 1589,
+      "signal": "trending"
+    },
+    {
+      "repo": "liebridunin1973/meshmuse",
+      "gain": 1429,
+      "window_days": 4,
+      "stars_per_day": 357.2,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "gain": 2496,
+      "window_days": 7,
+      "stars_per_day": 356.6,
+      "age_days": 1108,
+      "signal": "trending"
+    }
+  ]
+}
