@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-14T05:09:13+00:00",
+  "universe": 1000,
+  "snapshot": 984,
+  "trending": 25,
+  "new_candidates": 154,
+  "growth_top": [
+    {
+      "repo": "stablyai/orca",
+      "gain": 19830,
+      "window_days": 7,
+      "stars_per_day": 2832.9,
+      "age_days": 272,
+      "signal": "trending"
+    },
+    {
+      "repo": "51bodila/all-uncensored-ai",
+      "gain": 6353,
+      "window_days": 4,
+      "stars_per_day": 1588.2,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "Niko1221/Strata",
+      "gain": 9653,
+      "window_days": 7,
+      "stars_per_day": 1379.0,
+      "age_days": 81,
+      "signal": "trending"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "gain": 8800,
+      "window_days": 7,
+      "stars_per_day": 1257.1,
+      "age_days": 185,
+      "signal": "trending"
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "gain": 7709,
+      "window_days": 7,
+      "stars_per_day": 1101.3,
+      "age_days": 410,
+      "signal": "trending"
+    },
+    {
+      "repo": "tt-a1i/archify",
+      "gain": 5253,
+      "window_days": 7,
+      "stars_per_day": 750.4,
+      "age_days": 243,
+      "signal": "trending"
+    },
+    {
+      "repo": "RinDig/icm-architect",
+      "gain": 5251,
+      "window_days": 7,
+      "stars_per_day": 750.1,
+      "age_days": 149,
+      "signal": "trending"
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "gain": 4981,
+      "window_days": 7,
+      "stars_per_day": 711.6,
+      "age_days": 1468,
+      "signal": "trending"
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "gain": 4664,
+      "window_days": 7,
+      "stars_per_day": 666.3,
+      "age_days": 258,
+      "signal": "trending"
+    },
+    {
+      "repo": "Misakago/langcore-live2d-studio",
+      "gain": 3133,
+      "window_days": 5,
+      "stars_per_day": 626.6,
+      "age_days": 5,
+      "signal": "new"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "gain": 3924,
+      "window_days": 7,
+      "stars_per_day": 560.6,
+      "age_days": 556,
+      "signal": "trending"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "gain": 3596,
+      "window_days": 7,
+      "stars_per_day": 513.7,
+      "age_days": 294,
+      "signal": "trending"
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "gain": 3397,
+      "window_days": 7,
+      "stars_per_day": 485.3,
+      "age_days": 69,
+      "signal": "trending"
+    },
+    {
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "gain": 3362,
+      "window_days": 7,
+      "stars_per_day": 480.3,
+      "age_days": 265,
+      "signal": "trending"
+    },
+    {
+      "repo": "sai2fast/zword",
+      "gain": 2843,
+      "window_days": 7,
+      "stars_per_day": 406.1,
+      "age_days": 7,
+      "signal": "new"
+    }
+  ]
+}
