@@ -377,7 +377,7 @@
       "availability": [
         {
           "region": "culpeper-usa-1",
-          "available": true,
+          "available": false,
           "display_name": "US, Culpeper, VA",
           "rental_type": "on_demand"
         }
@@ -2007,7 +2007,7 @@
           "available": false,
           "display_name": "CA, Montreal",
           "rental_type": "spot",
-          "hourly_price": "40"
+          "hourly_price": "45"
         }
       ],
       "boot_time": {
@@ -2365,13 +2365,13 @@
         },
         {
           "region": "desmoines-usa-1",
-          "available": false,
+          "available": true,
           "display_name": "US, Des Moines, IA",
           "rental_type": "on_demand"
         },
         {
           "region": "wichita-usa-1",
-          "available": false,
+          "available": true,
           "display_name": "US, Wichita, KS",
           "rental_type": "on_demand"
         },
@@ -2622,7 +2622,7 @@
       "availability": [
         {
           "region": "montreal-canada-2",
-          "available": true,
+          "available": false,
           "display_name": "CA, Montreal",
           "rental_type": "on_demand"
         },
@@ -3392,7 +3392,7 @@
         },
         {
           "region": "atlanta-usa-3",
-          "available": true,
+          "available": false,
           "display_name": "US, Atlanta, GA",
           "rental_type": "on_demand"
         }
@@ -3491,15 +3491,15 @@
           "rental_type": "on_demand"
         },
         {
-          "region": "austin-usa-1",
-          "available": false,
-          "display_name": "US, Austin, TX",
-          "rental_type": "on_demand"
-        },
-        {
           "region": "atlanta-usa-3",
           "available": false,
           "display_name": "US, Atlanta, GA",
+          "rental_type": "on_demand"
+        },
+        {
+          "region": "austin-usa-1",
+          "available": false,
+          "display_name": "US, Austin, TX",
           "rental_type": "on_demand"
         }
       ],
@@ -4365,7 +4365,7 @@
         },
         {
           "region": "desmoines-usa-1",
-          "available": false,
+          "available": true,
           "display_name": "US, Des Moines, IA",
           "rental_type": "on_demand"
         }
@@ -4740,7 +4740,7 @@
         },
         {
           "region": "wichita-usa-1",
-          "available": false,
+          "available": true,
           "display_name": "US, Wichita, KS",
           "rental_type": "on_demand"
         },
@@ -4965,7 +4965,7 @@
         },
         {
           "region": "wichita-usa-1",
-          "available": false,
+          "available": true,
           "display_name": "US, Wichita, KS",
           "rental_type": "on_demand"
         },
@@ -5239,13 +5239,13 @@
         },
         {
           "region": "kansascity-usa-1",
-          "available": true,
+          "available": false,
           "display_name": "US, Kansas City, KS",
           "rental_type": "on_demand"
         },
         {
           "region": "desmoines-usa-1",
-          "available": true,
+          "available": false,
           "display_name": "US, Des Moines, IA",
           "rental_type": "on_demand"
         }
@@ -5831,7 +5831,7 @@
         },
         {
           "region": "dallas-usa-3",
-          "available": false,
+          "available": true,
           "display_name": "US, Dallas, TX",
           "rental_type": "on_demand"
         },
@@ -5967,7 +5967,7 @@
       "availability": [
         {
           "region": "warsaw-poland-1",
-          "available": false,
+          "available": true,
           "display_name": "PL, Warsaw",
           "rental_type": "on_demand"
         },
@@ -6019,12 +6019,6 @@
       "hourly_price": 1592,
       "availability": [
         {
-          "region": "dulles-usa-1",
-          "available": true,
-          "display_name": "US, Dulles, VA",
-          "rental_type": "on_demand"
-        },
-        {
           "region": "frankfurt-germany-7",
           "available": false,
           "display_name": "DE, Frankfurt",
@@ -6034,6 +6028,12 @@
           "region": "jerusalem-israel-1",
           "available": false,
           "display_name": "IL, Jerusalem",
+          "rental_type": "on_demand"
+        },
+        {
+          "region": "dulles-usa-1",
+          "available": true,
+          "display_name": "US, Dulles, VA",
           "rental_type": "on_demand"
         },
         {
@@ -6073,15 +6073,15 @@
           "rental_type": "on_demand"
         },
         {
-          "region": "phoenix-usa-2",
-          "available": true,
-          "display_name": "US, Phoenix, AZ",
-          "rental_type": "on_demand"
-        },
-        {
           "region": "tokyo-japan-1",
           "available": false,
           "display_name": "JP, Tokyo",
+          "rental_type": "on_demand"
+        },
+        {
+          "region": "phoenix-usa-2",
+          "available": true,
+          "display_name": "US, Phoenix, AZ",
           "rental_type": "on_demand"
         }
       ],
@@ -6287,7 +6287,7 @@
       "availability": [
         {
           "region": "paris-france-5",
-          "available": false,
+          "available": true,
           "display_name": "FR, Paris",
           "rental_type": "on_demand"
         },
@@ -6299,7 +6299,7 @@
         },
         {
           "region": "warsaw-poland-1",
-          "available": false,
+          "available": true,
           "display_name": "PL, Warsaw",
           "rental_type": "on_demand"
         }
@@ -7068,7 +7068,7 @@
       "availability": [
         {
           "region": "montreal-canada-2",
-          "available": false,
+          "available": true,
           "display_name": "CA, Montreal",
           "rental_type": "on_demand"
         }
@@ -7574,7 +7574,7 @@
       "availability": [
         {
           "region": "oslo-norway-1",
-          "available": false,
+          "available": true,
           "display_name": "NO, Oslo",
           "rental_type": "on_demand"
         }
@@ -7949,7 +7949,7 @@
       "availability": [
         {
           "region": "montreal-canada-2",
-          "available": false,
+          "available": true,
           "display_name": "CA, Montreal",
           "rental_type": "on_demand"
         }
@@ -7992,7 +7992,7 @@
       "availability": [
         {
           "region": "montreal-canada-2",
-          "available": false,
+          "available": true,
           "display_name": "CA, Montreal",
           "rental_type": "on_demand"
         }
@@ -8035,7 +8035,7 @@
       "availability": [
         {
           "region": "montreal-canada-2",
-          "available": false,
+          "available": true,
           "display_name": "CA, Montreal",
           "rental_type": "on_demand"
         }
@@ -8159,7 +8159,7 @@
       "availability": [
         {
           "region": "sendai-japan-1",
-          "available": false,
+          "available": true,
           "display_name": "JP, Sendai",
           "rental_type": "on_demand"
         },
@@ -8599,7 +8599,7 @@
         },
         {
           "region": "kansascity-usa-1",
-          "available": false,
+          "available": true,
           "display_name": "US, Kansas City, KS",
           "rental_type": "on_demand"
         }
@@ -8658,7 +8658,7 @@
         },
         {
           "region": "kansascity-usa-1",
-          "available": false,
+          "available": true,
           "display_name": "US, Kansas City, KS",
           "rental_type": "on_demand"
         }
@@ -8976,7 +8976,7 @@
       "availability": [
         {
           "region": "helsinki-finland-1",
-          "available": true,
+          "available": false,
           "display_name": "FI, Central",
           "rental_type": "on_demand"
         },
@@ -10048,7 +10048,7 @@
         },
         {
           "region": "helsinki-finland-1",
-          "available": true,
+          "available": false,
           "display_name": "FI, Central",
           "rental_type": "on_demand"
         },
@@ -10113,7 +10113,7 @@
         },
         {
           "region": "desmoines-usa-1",
-          "available": true,
+          "available": false,
           "display_name": "US, Des Moines, IA",
           "rental_type": "on_demand"
         }
@@ -10694,7 +10694,7 @@
         },
         {
           "region": "desmoines-usa-1",
-          "available": true,
+          "available": false,
           "display_name": "US, Des Moines, IA",
           "rental_type": "on_demand"
         },
@@ -10785,7 +10785,7 @@
       "availability": [
         {
           "region": "helsinki-finland-1",
-          "available": true,
+          "available": false,
           "display_name": "FI, Central",
           "rental_type": "on_demand"
         },
@@ -11104,7 +11104,7 @@
         },
         {
           "region": "dulles-usa-1",
-          "available": false,
+          "available": true,
           "display_name": "US, Dulles, VA",
           "rental_type": "on_demand"
         }
@@ -11271,7 +11271,7 @@
       "availability": [
         {
           "region": "desmoines-usa-1",
-          "available": true,
+          "available": false,
           "display_name": "US, Des Moines, IA",
           "rental_type": "on_demand"
         },
@@ -11606,7 +11606,7 @@
       "availability": [
         {
           "region": "beltsville-usa-1",
-          "available": false,
+          "available": true,
           "display_name": "US, Beltsville, MD",
           "rental_type": "on_demand"
         },
@@ -11965,19 +11965,19 @@
       "availability": [
         {
           "region": "helsinki-finland-2",
-          "available": false,
+          "available": true,
           "display_name": "FI, Central",
           "rental_type": "on_demand"
         },
         {
           "region": "helsinki-finland-3",
-          "available": false,
+          "available": true,
           "display_name": "FI, Central",
           "rental_type": "on_demand"
         },
         {
           "region": "helsinki-finland-1",
-          "available": false,
+          "available": true,
           "display_name": "FI, Central",
           "rental_type": "on_demand"
         }
@@ -12763,7 +12763,7 @@
       "availability": [
         {
           "region": "helsinki-finland-2",
-          "available": false,
+          "available": true,
           "display_name": "FI, Central",
           "rental_type": "on_demand"
         }
@@ -12898,13 +12898,13 @@
       "availability": [
         {
           "region": "helsinki-finland-2",
-          "available": false,
+          "available": true,
           "display_name": "FI, Central",
           "rental_type": "on_demand"
         },
         {
           "region": "helsinki-finland-3",
-          "available": false,
+          "available": true,
           "display_name": "FI, Central",
           "rental_type": "on_demand"
         }
@@ -12943,6 +12943,12 @@
       "nvlink": true,
       "hourly_price": 10293,
       "availability": [
+        {
+          "region": "us-southwest-1",
+          "available": false,
+          "display_name": "us-southwest-1",
+          "rental_type": "on_demand"
+        },
         {
           "region": "helsinki-finland-2",
           "available": false,
@@ -13781,7 +13787,7 @@
       "availability": [
         {
           "region": "helsinki-finland-3",
-          "available": false,
+          "available": true,
           "display_name": "FI, Central",
           "rental_type": "on_demand"
         },
@@ -13874,13 +13880,13 @@
       "hourly_price": 1190,
       "availability": [
         {
-          "region": "helsinki-finland-3",
+          "region": "helsinki-finland-2",
           "available": false,
           "display_name": "FI, Central",
           "rental_type": "on_demand"
         },
         {
-          "region": "helsinki-finland-2",
+          "region": "helsinki-finland-3",
           "available": false,
           "display_name": "FI, Central",
           "rental_type": "on_demand"
@@ -14104,7 +14110,7 @@
       "availability": [
         {
           "region": "helsinki-finland-3",
-          "available": false,
+          "available": true,
           "display_name": "FI, Central",
           "rental_type": "on_demand"
         }
@@ -14227,15 +14233,15 @@
       "hourly_price": 330,
       "availability": [
         {
-          "region": "paris-france-1",
-          "available": false,
-          "display_name": "FR, Paris",
-          "rental_type": "on_demand"
-        },
-        {
           "region": "warsaw-poland-1",
           "available": false,
           "display_name": "PL, Warsaw",
+          "rental_type": "on_demand"
+        },
+        {
+          "region": "paris-france-1",
+          "available": true,
+          "display_name": "FR, Paris",
           "rental_type": "on_demand"
         }
       ],

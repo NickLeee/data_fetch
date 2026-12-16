@@ -1,5 +1,5 @@
 {
- "count": 1485,
+ "count": 1497,
  "models": {
   "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF": {
    "added": "2026-11-01",
@@ -348,6 +348,16 @@
    "added": "2026-11-03",
    "created": "2026-10-28",
    "family": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+   "pipeline": "text-generation",
+   "scope": "llm",
+   "seen": "2026-12-16",
+   "variant": "quant:gguf",
+   "why": "quant_gguf"
+  },
+  "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF": {
+   "added": "2026-12-16",
+   "created": "2026-12-14",
+   "family": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "pipeline": "text-generation",
    "scope": "llm",
    "seen": "2026-12-16",
@@ -1573,6 +1583,15 @@
    "variant": "quant:gguf",
    "why": "quant_gguf"
   },
+  "Jaython/Qwen4-35B-A3B-FP8-Uncensored": {
+   "added": "2026-12-16",
+   "created": "2026-12-04",
+   "family": "Qwen/Qwen4-35B-A3B",
+   "pipeline": "text-generation",
+   "scope": "llm",
+   "variant": "quant:fp8",
+   "why": "quant_fp8"
+  },
   "JetBrains/Mellum2-12B-A2.5B-Instruct-GGUF-Q8_0": {
    "added": "2026-11-01",
    "created": "2026-06-04",
@@ -2110,6 +2129,15 @@
    "variant": "quant:gguf",
    "why": "quant_gguf"
   },
+  "Lucebox/DeepSeek-V4.1-Flash-ROCMFP23-GGUF": {
+   "added": "2026-12-16",
+   "created": "2026-09-17",
+   "family": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "scope": "llm",
+   "seen": "2026-12-16",
+   "variant": "quant:gguf",
+   "why": "quant_gguf"
+  },
   "LuffyTheFox/Qwen3.6-35B-A3B-Uncensored-Genesis-Hermes-GGUF": {
    "added": "2026-11-01",
    "created": "2026-11-18",
@@ -2512,6 +2540,16 @@
    "pipeline": "text-generation",
    "scope": "llm",
    "seen": "2026-12-14",
+   "variant": "quant:gguf",
+   "why": "quant_gguf"
+  },
+  "Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated-GGUF": {
+   "added": "2026-12-16",
+   "created": "2026-12-06",
+   "family": "Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated",
+   "pipeline": "text-generation",
+   "scope": "llm",
+   "seen": "2026-12-16",
    "variant": "quant:gguf",
    "why": "quant_gguf"
   },
@@ -5081,13 +5119,14 @@
    "family": "Qwen/Qwen4-35B-A3B",
    "pipeline": "image-text-to-text",
    "scope": "llm",
+   "seen": "2026-12-16",
    "variant": "quant:gguf",
    "why": "quant_gguf"
   },
   "aimeri/Qwen4-35B-A3B-heretic-uncensored-GGUF": {
    "added": "2026-12-10",
    "created": "2026-12-04",
-   "family": "synthetic0x/Qwen4-35B-A3B-Heretic",
+   "family": "aimeri/Qwen4-35B-A3B-heretic",
    "pipeline": "image-text-to-text",
    "scope": "llm",
    "seen": "2026-12-16",
@@ -6740,6 +6779,15 @@
    "variant": "quant:gguf",
    "why": "quant_gguf"
   },
+  "dongfangshuo/Dongfangshuo-Qwen3.8-27B-NSFW-Novel": {
+   "added": "2026-12-16",
+   "created": "2026-10-10",
+   "family": "adapter:dongfangshuo/Dongfangshuo-Qwen3.8-27B-NSFW",
+   "pipeline": "text-generation",
+   "scope": "llm",
+   "variant": "quant:gguf",
+   "why": "quant_gguf"
+  },
   "dongfangshuo/Dongfangshuo-Qwen3.8-27B-NSFW-v2-GGUF": {
    "added": "2026-11-01",
    "created": "2026-10-09",
@@ -8239,6 +8287,16 @@
    "variant": "base",
    "why": "org_top"
   },
+  "ibnzterrell/Meta-Llama-3.3-70B-Instruct-AWQ-INT4": {
+   "added": "2026-12-16",
+   "created": "2024-12-07",
+   "family": "meta-llama/Llama-3.3-70B-Instruct",
+   "pipeline": "text-generation",
+   "scope": "llm",
+   "seen": "2026-12-16",
+   "variant": "quant:awq",
+   "why": "quant_awq"
+  },
   "icecubetr/DeepSeek-V4.1-Flash-1017-dsx-2.6bit": {
    "added": "2026-11-17",
    "created": "2026-10-18",
@@ -9454,6 +9512,16 @@
    "variant": "quant:gguf",
    "why": "quant_gguf"
   },
+  "mfielding92/UD-2.0-Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF": {
+   "added": "2026-12-16",
+   "created": "2026-04-26",
+   "family": "Qwen/Qwen3.6-35B-A3B",
+   "pipeline": "image-text-to-text",
+   "scope": "llm",
+   "seen": "2026-12-16",
+   "variant": "quant:gguf",
+   "why": "quant_gguf"
+  },
   "miaomiao1233/Qwen4-35B-A3B-Uncensored-Q8-GGUF": {
    "added": "2026-12-05",
    "created": "2026-12-04",
@@ -10217,6 +10285,15 @@
    "variant": "quant:gguf",
    "why": "quant_gguf"
   },
+  "mradermacher/Ling-3.2-air-Uncensored-i1-GGUF": {
+   "added": "2026-12-16",
+   "created": "2026-12-15",
+   "family": "inclusionAI/Ling-3.2-air",
+   "scope": "llm",
+   "seen": "2026-12-16",
+   "variant": "quant:gguf",
+   "why": "quant_gguf"
+  },
   "mradermacher/LingSante-3.1-air-VL-GGUF": {
    "added": "2026-11-25",
    "created": "2026-11-23",
@@ -10448,6 +10525,14 @@
    "family": "adapter:wesleysimplicio/Simplicio-27B",
    "scope": "llm",
    "seen": "2026-12-16",
+   "variant": "quant:gguf",
+   "why": "quant_gguf"
+  },
+  "mradermacher/Swift-Qwen4-35B-A3B-Abliterated-i1-GGUF": {
+   "added": "2026-12-16",
+   "created": "2026-12-12",
+   "family": "ukisai/Swift-Qwen4-35B-A3B",
+   "scope": "llm",
    "variant": "quant:gguf",
    "why": "quant_gguf"
   },
@@ -10967,7 +11052,8 @@
    "added": "2026-11-01",
    "created": "2026-09-01",
    "family": "nvidia/Kumo-Tabular",
-   "scope": "llm",
+   "pipeline": "tabular-classification",
+   "scope": "other",
    "seen": "2026-12-16",
    "variant": "base",
    "why": "org_top"
@@ -12864,6 +12950,15 @@
    "variant": "quant:mlx",
    "why": "quant_mlx"
   },
+  "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-19.1GB": {
+   "added": "2026-12-16",
+   "created": "2026-12-05",
+   "family": "Qwen/Qwen4-35B-A3B",
+   "pipeline": "text-generation",
+   "scope": "llm",
+   "variant": "quant:mlx",
+   "why": "quant_mlx"
+  },
   "shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB": {
    "added": "2026-12-12",
    "created": "2026-12-05",
@@ -13647,6 +13742,16 @@
    "variant": "quant:gguf",
    "why": "quant_gguf"
   },
+  "unsloth/DeepSeek-V4.1-Flash-1214-GGUF": {
+   "added": "2026-12-16",
+   "created": "2026-12-14",
+   "family": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "pipeline": "image-text-to-text",
+   "scope": "llm",
+   "seen": "2026-12-16",
+   "variant": "quant:gguf",
+   "why": "quant_gguf"
+  },
   "unsloth/Devstral-Small-2-24B-Instruct-2512-GGUF": {
    "added": "2026-11-06",
    "created": "2025-12-10",
@@ -13958,6 +14063,15 @@
    "created": "2025-11-28",
    "family": "Qwen/Qwen3-Next-80B-A3B-Instruct",
    "pipeline": "text-generation",
+   "scope": "llm",
+   "seen": "2026-12-16",
+   "variant": "quant:gguf",
+   "why": "quant_gguf"
+  },
+  "unsloth/Qwen3-VL-235B-A22B-Instruct-1M-GGUF": {
+   "added": "2026-12-16",
+   "created": "2025-11-01",
+   "family": "Qwen/Qwen3-VL-235B-A22B-Instruct",
    "scope": "llm",
    "seen": "2026-12-16",
    "variant": "quant:gguf",
@@ -14542,5 +14656,5 @@
    "why": "org_top"
   }
  },
- "updated_at": "2026-12-16T07:01:48+00:00"
+ "updated_at": "2026-12-16T22:14:23+00:00"
 }
