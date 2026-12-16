@@ -7596,3 +7596,7 @@
 {"date": "2026-12-15", "symbol": "ES=F", "close": 7081.0, "volume": 223992}
 {"date": "2026-12-11", "symbol": "DGS10", "close": 4.88, "volume": null}
 {"date": "2026-12-11", "symbol": "DGS2", "close": 4.74, "volume": null}
+{"date": "2026-12-16", "symbol": "NQ=F", "close": 26284.5, "volume": 96422}
+{"date": "2026-12-16", "symbol": "ES=F", "close": 7001.0, "volume": 155415}
+{"date": "2026-12-14", "symbol": "DGS10", "close": 4.86, "volume": null}
+{"date": "2026-12-14", "symbol": "DGS2", "close": 4.72, "volume": null}
