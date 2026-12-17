@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-17T19:07:34+00:00",
+  "universe": 1000,
+  "snapshot": 1000,
+  "trending": 18,
+  "new_candidates": 154,
+  "growth_top": [
+    {
+      "repo": "walidboulanouar/freefall",
+      "gain": 24846,
+      "window_days": 2,
+      "stars_per_day": 12423.0,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "gain": 7890,
+      "window_days": 7,
+      "stars_per_day": 1127.1,
+      "age_days": 413,
+      "signal": "trending"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "gain": 7756,
+      "window_days": 7,
+      "stars_per_day": 1108.0,
+      "age_days": 559,
+      "signal": "trending"
+    },
+    {
+      "repo": "51bodila/all-uncensored-ai",
+      "gain": 7351,
+      "window_days": 7,
+      "stars_per_day": 1050.1,
+      "age_days": 7,
+      "signal": "new"
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "gain": 7014,
+      "window_days": 7,
+      "stars_per_day": 1002.0,
+      "age_days": 188,
+      "signal": "trending"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "gain": 6972,
+      "window_days": 7,
+      "stars_per_day": 996.0,
+      "age_days": 188,
+      "signal": "trending"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "gain": 6499,
+      "window_days": 7,
+      "stars_per_day": 928.4,
+      "age_days": 297,
+      "signal": "trending"
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "gain": 5035,
+      "window_days": 7,
+      "stars_per_day": 719.3,
+      "age_days": 1471,
+      "signal": "trending"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "gain": 4237,
+      "window_days": 7,
+      "stars_per_day": 605.3,
+      "age_days": 513,
+      "signal": "trending"
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "gain": 3507,
+      "window_days": 7,
+      "stars_per_day": 501.0,
+      "age_days": 343,
+      "signal": "trending"
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "gain": 2714,
+      "window_days": 7,
+      "stars_per_day": 387.7,
+      "age_days": 72,
+      "signal": "trending"
+    },
+    {
+      "repo": "nexu-io/opentv",
+      "gain": 965,
+      "window_days": 3,
+      "stars_per_day": 321.7,
+      "age_days": 3,
+      "signal": "new"
+    },
+    {
+      "repo": "cayden970207/nb3-pixel-character-craft",
+      "gain": 1048,
+      "window_days": 4,
+      "stars_per_day": 262.0,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "future-agi/omega",
+      "gain": 1810,
+      "window_days": 7,
+      "stars_per_day": 258.6,
+      "age_days": 7,
+      "signal": "new"
+    },
+    {
+      "repo": "zhenbai123/GPT-code-video-skills",
+      "gain": 1071,
+      "window_days": 5,
+      "stars_per_day": 214.2,
+      "age_days": 5,
+      "signal": "new"
+    }
+  ]
+}

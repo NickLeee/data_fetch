@@ -1,0 +1,49 @@
+{
+  "success": true,
+  "date": "2026-12-16T05:00:00.000Z",
+  "data": [
+    {
+      "gpu_type": "A100 SXM4",
+      "region": "global",
+      "index_value": 0.96,
+      "date": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "gpu_type": "B200",
+      "region": "global",
+      "index_value": 8.46,
+      "date": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "gpu_type": "B300",
+      "region": "global",
+      "index_value": 10.18,
+      "date": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "gpu_type": "H100 SXM",
+      "region": "global",
+      "index_value": 2.64,
+      "date": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "gpu_type": "H200",
+      "region": "global",
+      "index_value": 5.04,
+      "date": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "gpu_type": "RTX 5090",
+      "region": "global",
+      "index_value": 0.66,
+      "date": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "gpu_type": "RTX PRO 6000 WS",
+      "region": "global",
+      "index_value": 1.48,
+      "date": "2026-12-16T05:00:00.000Z"
+    }
+  ],
+  "count": 7
+}
