@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-19T18:34:35+00:00",
+  "universe": 1000,
+  "snapshot": 999,
+  "trending": 26,
+  "new_candidates": 159,
+  "growth_top": [
+    {
+      "repo": "walidboulanouar/freefall",
+      "gain": 33305,
+      "window_days": 4,
+      "stars_per_day": 8326.2,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "stablyai/orca",
+      "gain": 19242,
+      "window_days": 7,
+      "stars_per_day": 2748.9,
+      "age_days": 277,
+      "signal": "trending"
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "gain": 11510,
+      "window_days": 7,
+      "stars_per_day": 1644.3,
+      "age_days": 68,
+      "signal": "trending"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "gain": 8898,
+      "window_days": 7,
+      "stars_per_day": 1271.1,
+      "age_days": 561,
+      "signal": "trending"
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "gain": 7072,
+      "window_days": 7,
+      "stars_per_day": 1010.3,
+      "age_days": 190,
+      "signal": "trending"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "gain": 6346,
+      "window_days": 7,
+      "stars_per_day": 906.6,
+      "age_days": 299,
+      "signal": "trending"
+    },
+    {
+      "repo": "SirilLM/siri-llm",
+      "gain": 2234,
+      "window_days": 3,
+      "stars_per_day": 744.7,
+      "age_days": 3,
+      "signal": "new"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "gain": 4978,
+      "window_days": 7,
+      "stars_per_day": 711.1,
+      "age_days": 190,
+      "signal": "trending"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "gain": 3924,
+      "window_days": 7,
+      "stars_per_day": 560.6,
+      "age_days": 515,
+      "signal": "trending"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "gain": 3360,
+      "window_days": 7,
+      "stars_per_day": 480.0,
+      "age_days": 414,
+      "signal": "trending"
+    },
+    {
+      "repo": "openai/plugins",
+      "gain": 3250,
+      "window_days": 7,
+      "stars_per_day": 464.3,
+      "age_days": 290,
+      "signal": "trending"
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "gain": 3197,
+      "window_days": 7,
+      "stars_per_day": 456.7,
+      "age_days": 1473,
+      "signal": "trending"
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "gain": 2963,
+      "window_days": 7,
+      "stars_per_day": 423.3,
+      "age_days": 345,
+      "signal": "trending"
+    },
+    {
+      "repo": "zed-industries/gpui",
+      "gain": 2593,
+      "window_days": 7,
+      "stars_per_day": 370.4,
+      "age_days": 1643,
+      "signal": "trending"
+    },
+    {
+      "repo": "TiElixir/blender-anything",
+      "gain": 989,
+      "window_days": 3,
+      "stars_per_day": 329.7,
+      "age_days": 3,
+      "signal": "new"
+    }
+  ]
+}

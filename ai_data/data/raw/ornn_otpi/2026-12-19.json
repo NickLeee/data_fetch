@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "access": "public-3mo",
+  "date": "2026-12-18",
+  "count": 4,
+  "data": [
+    {
+      "date": "2026-12-18",
+      "lab": "anthropic",
+      "indexPerMtok": 0.6582694144142186,
+      "computedAt": "2026-12-19T13:01:55.585Z"
+    },
+    {
+      "date": "2026-12-18",
+      "lab": "openai",
+      "indexPerMtok": 0.380378400047438,
+      "computedAt": "2026-12-19T13:01:55.585Z"
+    },
+    {
+      "date": "2026-12-18",
+      "lab": "google",
+      "indexPerMtok": 0.6736028345192867,
+      "computedAt": "2026-12-19T13:01:55.585Z"
+    },
+    {
+      "date": "2026-12-18",
+      "lab": "deepseek",
+      "indexPerMtok": 0.0213166925921734,
+      "computedAt": "2026-12-19T13:01:55.585Z"
+    }
+  ]
+}
