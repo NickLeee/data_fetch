@@ -470,3 +470,7 @@
 {"date": "2026-12-18", "lab": "openai", "usd_per_mtok": 0.380378400047438}
 {"date": "2026-12-18", "lab": "google", "usd_per_mtok": 0.6736028345192867}
 {"date": "2026-12-18", "lab": "deepseek", "usd_per_mtok": 0.0213166925921734}
+{"date": "2026-12-19", "lab": "anthropic", "usd_per_mtok": 0.6629857845431321}
+{"date": "2026-12-19", "lab": "openai", "usd_per_mtok": 0.41675168322364065}
+{"date": "2026-12-19", "lab": "google", "usd_per_mtok": 0.6758584684410627}
+{"date": "2026-12-19", "lab": "deepseek", "usd_per_mtok": 0.0210551461846576}

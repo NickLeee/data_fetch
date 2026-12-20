@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-20T18:36:24+00:00",
+  "universe": 1000,
+  "snapshot": 999,
+  "trending": 22,
+  "new_candidates": 163,
+  "growth_top": [
+    {
+      "repo": "walidboulanouar/freefall",
+      "gain": 35732,
+      "window_days": 5,
+      "stars_per_day": 7146.4,
+      "age_days": 5,
+      "signal": "new"
+    },
+    {
+      "repo": "stablyai/orca",
+      "gain": 19157,
+      "window_days": 7,
+      "stars_per_day": 2736.7,
+      "age_days": 278,
+      "signal": "trending"
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "gain": 11610,
+      "window_days": 7,
+      "stars_per_day": 1658.6,
+      "age_days": 69,
+      "signal": "trending"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "gain": 9188,
+      "window_days": 7,
+      "stars_per_day": 1312.6,
+      "age_days": 562,
+      "signal": "trending"
+    },
+    {
+      "repo": "Bndrwe/bob",
+      "gain": 2247,
+      "window_days": 2,
+      "stars_per_day": 1123.5,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "gain": 7742,
+      "window_days": 7,
+      "stars_per_day": 1106.0,
+      "age_days": 320,
+      "signal": "trending"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "gain": 5515,
+      "window_days": 7,
+      "stars_per_day": 787.9,
+      "age_days": 300,
+      "signal": "trending"
+    },
+    {
+      "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "gain": 1445,
+      "window_days": 2,
+      "stars_per_day": 722.5,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "gain": 4755,
+      "window_days": 7,
+      "stars_per_day": 679.3,
+      "age_days": 191,
+      "signal": "trending"
+    },
+    {
+      "repo": "SirilLM/siri-llm",
+      "gain": 2381,
+      "window_days": 4,
+      "stars_per_day": 595.2,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "gain": 4166,
+      "window_days": 7,
+      "stars_per_day": 595.1,
+      "age_days": 415,
+      "signal": "trending"
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "gain": 3944,
+      "window_days": 7,
+      "stars_per_day": 563.4,
+      "age_days": 516,
+      "signal": "trending"
+    },
+    {
+      "repo": "openai/plugins",
+      "gain": 3634,
+      "window_days": 7,
+      "stars_per_day": 519.1,
+      "age_days": 291,
+      "signal": "trending"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "gain": 3162,
+      "window_days": 7,
+      "stars_per_day": 451.7,
+      "age_days": 83,
+      "signal": "trending"
+    },
+    {
+      "repo": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "gain": 815,
+      "window_days": 2,
+      "stars_per_day": 407.5,
+      "age_days": 2,
+      "signal": "new"
+    }
+  ]
+}
