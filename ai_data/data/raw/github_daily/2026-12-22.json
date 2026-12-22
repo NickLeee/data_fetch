@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-22T20:28:29+00:00",
+  "universe": 1000,
+  "snapshot": 995,
+  "trending": 24,
+  "new_candidates": 170,
+  "growth_top": [
+    {
+      "repo": "walidboulanouar/freefall",
+      "gain": 40040,
+      "window_days": 7,
+      "stars_per_day": 5720.0,
+      "age_days": 7,
+      "signal": "new"
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "gain": 11237,
+      "window_days": 7,
+      "stars_per_day": 1605.3,
+      "age_days": 71,
+      "signal": "trending"
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "gain": 8514,
+      "window_days": 7,
+      "stars_per_day": 1216.3,
+      "age_days": 564,
+      "signal": "trending"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "gain": 7815,
+      "window_days": 7,
+      "stars_per_day": 1116.4,
+      "age_days": 322,
+      "signal": "trending"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "gain": 6203,
+      "window_days": 7,
+      "stars_per_day": 886.1,
+      "age_days": 85,
+      "signal": "trending"
+    },
+    {
+      "repo": "Bndrwe/bob",
+      "gain": 3021,
+      "window_days": 4,
+      "stars_per_day": 755.2,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "gain": 4857,
+      "window_days": 7,
+      "stars_per_day": 693.9,
+      "age_days": 417,
+      "signal": "trending"
+    },
+    {
+      "repo": "Sudhendra/pretrain-index",
+      "gain": 1729,
+      "window_days": 3,
+      "stars_per_day": 576.3,
+      "age_days": 3,
+      "signal": "new"
+    },
+    {
+      "repo": "openai/plugins",
+      "gain": 3891,
+      "window_days": 7,
+      "stars_per_day": 555.9,
+      "age_days": 293,
+      "signal": "trending"
+    },
+    {
+      "repo": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "gain": 2233,
+      "window_days": 5,
+      "stars_per_day": 446.6,
+      "age_days": 5,
+      "signal": "new"
+    },
+    {
+      "repo": "SirilLM/siri-llm",
+      "gain": 2619,
+      "window_days": 6,
+      "stars_per_day": 436.5,
+      "age_days": 6,
+      "signal": "new"
+    },
+    {
+      "repo": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "gain": 1446,
+      "window_days": 4,
+      "stars_per_day": 361.5,
+      "age_days": 4,
+      "signal": "new"
+    },
+    {
+      "repo": "TiElixir/blender-anything",
+      "gain": 1960,
+      "window_days": 6,
+      "stars_per_day": 326.7,
+      "age_days": 6,
+      "signal": "new"
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "gain": 2247,
+      "window_days": 7,
+      "stars_per_day": 321.0,
+      "age_days": 319,
+      "signal": "trending"
+    },
+    {
+      "repo": "commaai/openpilot",
+      "gain": 2104,
+      "window_days": 7,
+      "stars_per_day": 300.6,
+      "age_days": 3680,
+      "signal": "trending"
+    }
+  ]
+}
