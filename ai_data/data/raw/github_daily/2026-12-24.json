@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-24T20:02:27+00:00",
+  "universe": 1000,
+  "snapshot": 998,
+  "trending": 26,
+  "new_candidates": 182,
+  "growth_top": [
+    {
+      "repo": "Ray-lea/Argus",
+      "gain": 11651,
+      "window_days": 7,
+      "stars_per_day": 1664.4,
+      "age_days": 73,
+      "signal": "trending"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "gain": 9219,
+      "window_days": 7,
+      "stars_per_day": 1317.0,
+      "age_days": 87,
+      "signal": "trending"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "gain": 4733,
+      "window_days": 7,
+      "stars_per_day": 676.1,
+      "age_days": 419,
+      "signal": "trending"
+    },
+    {
+      "repo": "Bndrwe/bob",
+      "gain": 3802,
+      "window_days": 6,
+      "stars_per_day": 633.7,
+      "age_days": 6,
+      "signal": "new"
+    },
+    {
+      "repo": "khang99kl/ai-pentest",
+      "gain": 1171,
+      "window_days": 2,
+      "stars_per_day": 585.5,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "PycKamil/skyfall",
+      "gain": 2589,
+      "window_days": 5,
+      "stars_per_day": 517.8,
+      "age_days": 5,
+      "signal": "new"
+    },
+    {
+      "repo": "openai/plugins",
+      "gain": 3459,
+      "window_days": 7,
+      "stars_per_day": 494.1,
+      "age_days": 295,
+      "signal": "trending"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "gain": 3416,
+      "window_days": 7,
+      "stars_per_day": 488.0,
+      "age_days": 745,
+      "signal": "trending"
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "gain": 2983,
+      "window_days": 7,
+      "stars_per_day": 426.1,
+      "age_days": 344,
+      "signal": "trending"
+    },
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "gain": 2785,
+      "window_days": 7,
+      "stars_per_day": 397.9,
+      "age_days": 267,
+      "signal": "trending"
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "gain": 2748,
+      "window_days": 7,
+      "stars_per_day": 392.6,
+      "age_days": 366,
+      "signal": "trending"
+    },
+    {
+      "repo": "Sudhendra/pretrain-index",
+      "gain": 1794,
+      "window_days": 5,
+      "stars_per_day": 358.8,
+      "age_days": 5,
+      "signal": "new"
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "gain": 2498,
+      "window_days": 7,
+      "stars_per_day": 356.9,
+      "age_days": 321,
+      "signal": "trending"
+    },
+    {
+      "repo": "NVIDIA/garak",
+      "gain": 2364,
+      "window_days": 7,
+      "stars_per_day": 337.7,
+      "age_days": 1324,
+      "signal": "trending"
+    },
+    {
+      "repo": "erfanzar/inferrax",
+      "gain": 640,
+      "window_days": 2,
+      "stars_per_day": 320.0,
+      "age_days": 2,
+      "signal": "new"
+    }
+  ]
+}
