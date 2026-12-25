@@ -1009,3 +1009,10 @@
 {"date": "2026-12-23", "gpu": "H200", "usd_per_hr": 4.99}
 {"date": "2026-12-23", "gpu": "RTX 5090", "usd_per_hr": 0.66}
 {"date": "2026-12-23", "gpu": "RTX PRO 6000 WS", "usd_per_hr": 1.5}
+{"date": "2026-12-24", "gpu": "A100 SXM4", "usd_per_hr": 0.95}
+{"date": "2026-12-24", "gpu": "B200", "usd_per_hr": 7.81}
+{"date": "2026-12-24", "gpu": "B300", "usd_per_hr": 9.99}
+{"date": "2026-12-24", "gpu": "H100 SXM", "usd_per_hr": 2.65}
+{"date": "2026-12-24", "gpu": "H200", "usd_per_hr": 4.63}
+{"date": "2026-12-24", "gpu": "RTX 5090", "usd_per_hr": 0.66}
+{"date": "2026-12-24", "gpu": "RTX PRO 6000 WS", "usd_per_hr": 1.51}

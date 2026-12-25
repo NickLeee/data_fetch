@@ -1,0 +1,129 @@
+{
+  "fetched_at": "2026-12-25T19:57:41+00:00",
+  "universe": 1000,
+  "snapshot": 1000,
+  "trending": 21,
+  "new_candidates": 186,
+  "growth_top": [
+    {
+      "repo": "Ray-lea/Argus",
+      "gain": 11887,
+      "window_days": 7,
+      "stars_per_day": 1698.1,
+      "age_days": 74,
+      "signal": "trending"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "gain": 9476,
+      "window_days": 7,
+      "stars_per_day": 1353.7,
+      "age_days": 88,
+      "signal": "trending"
+    },
+    {
+      "repo": "Bndrwe/bob",
+      "gain": 4050,
+      "window_days": 7,
+      "stars_per_day": 578.6,
+      "age_days": 7,
+      "signal": "new"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "gain": 3798,
+      "window_days": 7,
+      "stars_per_day": 542.6,
+      "age_days": 420,
+      "signal": "trending"
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "gain": 3757,
+      "window_days": 7,
+      "stars_per_day": 536.7,
+      "age_days": 746,
+      "signal": "trending"
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "gain": 3416,
+      "window_days": 7,
+      "stars_per_day": 488.0,
+      "age_days": 367,
+      "signal": "trending"
+    },
+    {
+      "repo": "PycKamil/skyfall",
+      "gain": 2896,
+      "window_days": 6,
+      "stars_per_day": 482.7,
+      "age_days": 6,
+      "signal": "new"
+    },
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "gain": 3183,
+      "window_days": 7,
+      "stars_per_day": 454.7,
+      "age_days": 268,
+      "signal": "trending"
+    },
+    {
+      "repo": "khang99kl/ai-pentest",
+      "gain": 1177,
+      "window_days": 3,
+      "stars_per_day": 392.3,
+      "age_days": 3,
+      "signal": "new"
+    },
+    {
+      "repo": "NVIDIA/garak",
+      "gain": 2487,
+      "window_days": 7,
+      "stars_per_day": 355.3,
+      "age_days": 1325,
+      "signal": "trending"
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "gain": 2406,
+      "window_days": 7,
+      "stars_per_day": 343.7,
+      "age_days": 322,
+      "signal": "trending"
+    },
+    {
+      "repo": "zeeekh35k/deepseek-pojia",
+      "gain": 662,
+      "window_days": 2,
+      "stars_per_day": 331.0,
+      "age_days": 2,
+      "signal": "new"
+    },
+    {
+      "repo": "0x4m4/hexstrike-ai",
+      "gain": 2115,
+      "window_days": 7,
+      "stars_per_day": 302.1,
+      "age_days": 533,
+      "signal": "trending"
+    },
+    {
+      "repo": "Sudhendra/pretrain-index",
+      "gain": 1808,
+      "window_days": 6,
+      "stars_per_day": 301.3,
+      "age_days": 6,
+      "signal": "new"
+    },
+    {
+      "repo": "deepseek-ai/3FS",
+      "gain": 2094,
+      "window_days": 7,
+      "stars_per_day": 299.1,
+      "age_days": 666,
+      "signal": "trending"
+    }
+  ]
+}
